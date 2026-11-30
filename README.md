@@ -2,12 +2,27 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=260&section=header&text=Chandra%20Kiran%20Malkapuram&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20DevOps%20Engineer%20%7C%20Cloud%20%26%20AI%20Systems%20Builder&descAlignY=55&descSize=18" width="100%"/>
 
-<a href="https://www.linkedin.com/in/chandra-kiran-malkapuram/">
+<a href="https://chandrakiran.dev">
   <img src="https://readme-typing-svg.demolab.com/?lines=Building+production+AI+%26+DevOps+systems;React+%C2%B7+Python+%C2%B7+Azure+%C2%B7+Docker+%C2%B7+CI%2FCD;Currently+Retail assistent+%E2%80%94+multilingual+TTS;London,+UK+%F0%9F%87%AC%F0%9F%87%A7&font=Fira+Code&center=true&width=650&height=45&color=00C6FF&vCenter=true&size=22&pause=1800"/>
 </a>
 
-<br/>
+<br/><br/>
 
+<a href="https://chandrakiran.dev">
+  <img src="https://img.shields.io/badge/🌐_VISIT_MY_WEBSITE-chandrakiran.dev-a594ff?style=for-the-badge&labelColor=0b0c10" alt="Visit my website: chandrakiran.dev" height="48"/>
+</a>
+
+<br/><br/>
+
+<a href="https://chandrakiran.dev">
+  <img src="assets/site-preview.jpg" alt="Screenshot of chandrakiran.dev — click to open my website" width="85%"/>
+</a>
+
+<sub>👆 Click to explore my portfolio, projects and articles</sub>
+
+<br/><br/>
+
+<a href="https://chandrakiran.dev"><img src="https://img.shields.io/badge/Website-chandrakiran.dev-6ee7c8?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0b0c10"/></a>
 <a href="https://www.linkedin.com/in/chandra-kiran-malkapuram/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://github.com/chandrakiranmalkapuram"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/Location-London,_UK-2c5364?style=for-the-badge&logo=googlemaps&logoColor=white"/>
@@ -125,6 +140,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:2c5364,100:0f2027&height=140&section=footer&animation=fadeIn"/>
 
-**Thanks for stopping by — let's connect on [LinkedIn](https://www.linkedin.com/in/chandra-kiran-malkapuram/)!**
+**Thanks for stopping by! Explore my work at [chandrakiran.dev](https://chandrakiran.dev) or connect on [LinkedIn](https://www.linkedin.com/in/chandra-kiran-malkapuram/).**
 
 </div>
